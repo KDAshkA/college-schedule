@@ -1768,7 +1768,7 @@ BEGIN:VEVENT
 SUMMARY:История
 DTSTART;TZID=Europe/Moscow:20261223T130500
 DTEND;TZID=Europe/Moscow:20261223T143500
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-23-p3-all@petrocollege.ru
 DESCRIPTION:Пара №: 3\nПреподаватель: Максимов 
  Всеволод Дмитриевич\nКабинет: 1/206
@@ -1778,7 +1778,7 @@ BEGIN:VEVENT
 SUMMARY:История
 DTSTART;TZID=Europe/Moscow:20261223T145000
 DTEND;TZID=Europe/Moscow:20261223T162000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-23-p4-all@petrocollege.ru
 DESCRIPTION:Пара №: 4\nПреподаватель: Максимов 
  Всеволод Дмитриевич\nКабинет: 1/206
@@ -1788,7 +1788,7 @@ BEGIN:VEVENT
 SUMMARY:Основы безопасности и защиты Родины
 DTSTART;TZID=Europe/Moscow:20261224T090000
 DTEND;TZID=Europe/Moscow:20261224T103000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p1-all@petrocollege.ru
 DESCRIPTION:Пара №: 1\nПреподаватель: Смирнова 
  Диана Яковлевна\nКабинет: 2/215
@@ -1798,7 +1798,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура (Подгруппа: 1)
 DTSTART;TZID=Europe/Moscow:20261224T105000
 DTEND;TZID=Europe/Moscow:20261224T122000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p2-Подгруппа: 1@petrocollege.ru
 DESCRIPTION:Пара №: 2\nПреподаватель: Соболева 
  Галина Михайловна\nКабинет: 1/С.зал №1
@@ -1808,7 +1808,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура (Подгруппа: 2)
 DTSTART;TZID=Europe/Moscow:20261224T105000
 DTEND;TZID=Europe/Moscow:20261224T122000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p2-Подгруппа: 2@petrocollege.ru
 DESCRIPTION:Пара №: 2\nПреподаватель: Карнаухо
  ва Анастасия Владимировна\nКабинет: 1/С.з
@@ -1882,7 +1882,7 @@ BEGIN:VEVENT
 SUMMARY:Русский язык
 DTSTART;TZID=Europe/Moscow:20261223T105000
 DTEND;TZID=Europe/Moscow:20261223T122000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-23-p2-all@petrocollege.ru
 DESCRIPTION:Пара №: 2\nПреподаватель: Титова Ир
  ина Евгеньевна\nКабинет: 1/201
@@ -1892,7 +1892,7 @@ BEGIN:VEVENT
 SUMMARY:Физика (Подгруппа: 1)
 DTSTART;TZID=Europe/Moscow:20261224T130500
 DTEND;TZID=Europe/Moscow:20261224T143500
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p3-Подгруппа: 1@petrocollege.ru
 DESCRIPTION:Пара №: 3\nПреподаватель: Романова 
  Галина Алексеевна\nКабинет: 1/221
@@ -1902,7 +1902,7 @@ BEGIN:VEVENT
 SUMMARY:Физика (Подгруппа: 2)
 DTSTART;TZID=Europe/Moscow:20261224T130500
 DTEND;TZID=Europe/Moscow:20261224T143500
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p3-Подгруппа: 2@petrocollege.ru
 DESCRIPTION:Пара №: 3\nПреподаватель: Вакансия 
  Романова 14\nКабинет: техсовм
@@ -1912,7 +1912,7 @@ BEGIN:VEVENT
 SUMMARY:РАЗГОВОРЫ О ВАЖНОМ 45 МИНУТ
 DTSTART;TZID=Europe/Moscow:20261224T145000
 DTEND;TZID=Europe/Moscow:20261224T162000
-DTSTAMP:20261224T120413Z
+DTSTAMP:20261224T202730Z
 UID:2026-12-24-p4-all@petrocollege.ru
 DESCRIPTION:Пара №: 4\nПреподаватель: Паллонен 
  Ирина Анатольевна\nКабинет: 1/221
